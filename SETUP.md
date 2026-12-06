@@ -4,7 +4,7 @@
 - Node.js 20+
 - Conta no [Neon](https://neon.tech) (base de dados PostgreSQL gratuita)
 - Conta no [Cloudinary](https://cloudinary.com) (opcional — uploads)
-
+jk
 ---
 
 ## 1. Backend
